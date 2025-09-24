@@ -1,0 +1,118 @@
+body {
+    background-color: #272727;
+    color: white;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    display: grid;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px; /* Adjust spacing as needed */
+}
+.navbar {
+    border-radius: 12px;
+    margin-top: 24px; /* Add this line */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #393e46;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    padding: 0 24px;
+    height: 60px;
+    gap: 18px;
+}
+
+.navbar button {
+    border-radius: 12px;
+    background: #00adb5;
+    color: #fff;
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 10px 24px;
+    margin: 0;
+    border: none;
+    cursor: pointer;
+    transition: 
+        background 0.3s,
+        transform 0.2s,
+        box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.navbar button:hover {
+    background: #007b7f;
+    transform: scale(1.08);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+}
+.intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    gap: 12px;
+}
+
+.intro img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    margin-bottom: 8px;
+}
+
+.skills {
+    background: #393e46;
+    border-radius: 12px;
+    padding: 18px 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0 0;
+    display: flex;
+    gap: 16px;
+}
+
+.skills li {
+    background: #00adb5;
+    color: #fff;
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-weight: 500;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.contact {
+    background: #393e46;
+    border-radius: 12px;
+    padding: 18px 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    gap: 6px;
+}
+
+.contact a:hover {
+    color: #00adb5;
+    text-decoration: underline;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
